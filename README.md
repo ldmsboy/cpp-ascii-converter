@@ -1,3 +1,9 @@
+## Demo en consola
+
+<p align="center">
+  <img src="assets/demo.gif" alt="Demo interactivo en consola" width="100%" />
+</p>
+
 <p align="center">
   <img src="assets/banner.png" alt="Convertidor ASCII Bidireccional (Consola C++)" width="100%" />
 </p>
